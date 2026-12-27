@@ -1,0 +1,1087 @@
+{
+ "format": 1,
+ "widgets": [
+  {
+   "id": "clock-stack",
+   "name": {
+    "en": "Stacked time",
+    "bn": "ওপর-নিচ সময়"
+   },
+   "group": "clock",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "clock",
+      "x": 10,
+      "y": 4,
+      "w": 150,
+      "h": 66,
+      "s": 66,
+      "v": "hh",
+      "v24": "HH"
+     },
+     {
+      "t": "clock",
+      "x": 10,
+      "y": 66,
+      "w": 150,
+      "h": 66,
+      "s": 66,
+      "v": "mm",
+      "c": "accentText"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 152,
+      "s": 12,
+      "v": "{date:EEE, d MMM}",
+      "c": "muted",
+      "b": 0,
+      "a": 0
+     }
+    ],
+    "bg": "#1D2625",
+    "accent": "#E4572E"
+   }
+  },
+  {
+   "id": "clock-line",
+   "name": {
+    "en": "Time and words",
+    "bn": "সময় আর কথা"
+   },
+   "group": "clock",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x160",
+    "layers": [
+     {
+      "t": "clock",
+      "x": 16,
+      "y": 22,
+      "w": 318,
+      "h": 70,
+      "s": 70,
+      "v": "h:mm",
+      "v24": "HH:mm"
+     },
+     {
+      "t": "text",
+      "x": 175,
+      "y": 108,
+      "s": 15,
+      "v": "{hello}",
+      "c": "accentText",
+      "b": 1,
+      "a": 0
+     },
+     {
+      "t": "text",
+      "x": 175,
+      "y": 132,
+      "s": 13,
+      "v": "{date:EEEE, d MMMM}",
+      "c": "muted",
+      "b": 0,
+      "a": 0
+     }
+    ],
+    "bg": "#FFFFFF",
+    "font": "cond"
+   }
+  },
+  {
+   "id": "clock-seal",
+   "name": {
+    "en": "Day ring clock",
+    "bn": "দিনের বৃত্ত"
+   },
+   "group": "clock",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "ring",
+      "x": 85,
+      "y": 85,
+      "r": 72,
+      "p": 5,
+      "v": "day",
+      "c": "accent"
+     },
+     {
+      "t": "clock",
+      "x": 25,
+      "y": 52,
+      "w": 120,
+      "h": 48,
+      "s": 38,
+      "v": "h:mm",
+      "v24": "HH:mm"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 112,
+      "s": 12,
+      "v": "{date:EEE d}",
+      "c": "muted",
+      "b": 0,
+      "a": 0
+     }
+    ],
+    "bg": "#000000",
+    "accent": "#1F9E8F",
+    "corner": "48"
+   }
+  },
+  {
+   "id": "clock-soft",
+   "name": {
+    "en": "Soft dial",
+    "bn": "নরম ডায়াল"
+   },
+   "group": "clock",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "dot",
+      "x": 85,
+      "y": 85,
+      "r": 76,
+      "c": "soft"
+     },
+     {
+      "t": "dot",
+      "x": 85,
+      "y": 85,
+      "r": 58,
+      "c": "soft"
+     },
+     {
+      "t": "hands",
+      "x": 85,
+      "y": 85,
+      "r": 74
+     }
+    ],
+    "bg": "#C9D6D1",
+    "accent": "#E4572E",
+    "hands": "thin",
+    "corner": "48"
+   }
+  },
+  {
+   "id": "dial-roman",
+   "name": {
+    "en": "Roman dial",
+    "bn": "রোমান ঘড়ি"
+   },
+   "group": "clock",
+   "kind": "DIAL",
+   "settings": {
+    "marks": "roman",
+    "hands": "classic",
+    "font": "serif",
+    "seconds": "false",
+    "bg": "#FFFFFF",
+    "accent": "#5B2E35"
+   }
+  },
+  {
+   "id": "dial-night",
+   "name": {
+    "en": "Night dial",
+    "bn": "রাতের ঘড়ি"
+   },
+   "group": "clock",
+   "kind": "DIAL",
+   "settings": {
+    "marks": "none",
+    "hands": "thin",
+    "bg": "#0B1026",
+    "bg2": "#2B3A55",
+    "accent": "#E8A317"
+   }
+  },
+  {
+   "id": "desk-navy",
+   "name": {
+    "en": "Navy desk clock",
+    "bn": "নেভি টেবিল ঘড়ি"
+   },
+   "group": "clock",
+   "kind": "DESK",
+   "settings": {
+    "case": "#2B3A55",
+    "bg": "#F4EFE6",
+    "accent": "#E4572E"
+   }
+  },
+  {
+   "id": "desk-brick",
+   "name": {
+    "en": "Brick desk clock",
+    "bn": "ইটরঙা টেবিল ঘড়ি"
+   },
+   "group": "clock",
+   "kind": "DESK",
+   "settings": {
+    "case": "#8C3B2E",
+    "marks": "roman",
+    "window": "day",
+    "font": "serif",
+    "accent": "#D8A13A"
+   }
+  },
+  {
+   "id": "flip-clear",
+   "name": {
+    "en": "Clear flip",
+    "bn": "স্বচ্ছ ফ্লিপ"
+   },
+   "group": "clock",
+   "kind": "FLIP",
+   "settings": {
+    "card": "none",
+    "opacity": "0",
+    "theme": "dark",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "flip-wine",
+   "name": {
+    "en": "Wine flip",
+    "bn": "মেরুন ফ্লিপ"
+   },
+   "group": "clock",
+   "kind": "FLIP",
+   "settings": {
+    "card": "soft",
+    "bg": "#5B2E35",
+    "bg2": "#2A1720",
+    "accent": "#E9C7B0"
+   }
+  },
+  {
+   "id": "date-big",
+   "name": {
+    "en": "Big date",
+    "bn": "বড় তারিখ"
+   },
+   "group": "date",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "box",
+      "x": 0,
+      "y": 0,
+      "w": 170,
+      "h": 42,
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 22,
+      "s": 15,
+      "v": "{date:EEEE}",
+      "c": "onAccent",
+      "b": 1,
+      "a": 0
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 94,
+      "s": 74,
+      "v": "{date:d}",
+      "c": "ink",
+      "b": 1,
+      "a": 0
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 145,
+      "s": 14,
+      "v": "{date:MMMM yyyy}",
+      "c": "muted",
+      "b": 0,
+      "a": 0
+     }
+    ],
+    "bg": "#FFFFFF",
+    "accent": "#E4572E"
+   }
+  },
+  {
+   "id": "date-left",
+   "name": {
+    "en": "Quiet date",
+    "bn": "শান্ত তারিখ"
+   },
+   "group": "date",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "text",
+      "x": 18,
+      "y": 40,
+      "s": 30,
+      "v": "{date:EEEE}",
+      "c": "ink",
+      "b": 1,
+      "a": -1,
+      "m": 136
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 68,
+      "s": 15,
+      "v": "{date:d MMMM}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "line",
+      "x": 18,
+      "y": 100,
+      "x2": 52,
+      "y2": 100,
+      "p": 3,
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 128,
+      "s": 12,
+      "v": "{percent:year}",
+      "c": "ink",
+      "b": 1,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 147,
+      "s": 12,
+      "v": "{left}",
+      "c": "muted",
+      "b": 0,
+      "a": -1,
+      "m": 140
+     }
+    ],
+    "font": "serif"
+   }
+  },
+  {
+   "id": "year-dots",
+   "name": {
+    "en": "Year in dots",
+    "bn": "ফোঁটায় বছর"
+   },
+   "group": "date",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x176",
+    "layers": [
+     {
+      "t": "text",
+      "x": 18,
+      "y": 24,
+      "s": 14,
+      "v": "{date:yyyy}",
+      "c": "ink",
+      "b": 1,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 332,
+      "y": 24,
+      "s": 14,
+      "v": "{percent:year}",
+      "c": "accentText",
+      "b": 1,
+      "a": 1
+     },
+     {
+      "t": "grid",
+      "x": 14,
+      "y": 40,
+      "w": 322,
+      "cols": 31,
+      "n": 365,
+      "v": "year",
+      "c": "accent"
+     }
+    ],
+    "bg": "#1D2625",
+    "accent": "#E8A317"
+   }
+  },
+  {
+   "id": "bars",
+   "name": {
+    "en": "Time passing",
+    "bn": "সময়ের হিসাব"
+   },
+   "group": "date",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "text",
+      "x": 18,
+      "y": 26,
+      "s": 13,
+      "v": "{date:EEEE}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 152,
+      "y": 26,
+      "s": 13,
+      "v": "{percent:day}",
+      "c": "ink",
+      "b": 1,
+      "a": 1
+     },
+     {
+      "t": "bar",
+      "x": 18,
+      "y": 37,
+      "w": 134,
+      "h": 6,
+      "v": "day",
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 76,
+      "s": 13,
+      "v": "{date:MMMM}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 152,
+      "y": 76,
+      "s": 13,
+      "v": "{percent:month}",
+      "c": "ink",
+      "b": 1,
+      "a": 1
+     },
+     {
+      "t": "bar",
+      "x": 18,
+      "y": 87,
+      "w": 134,
+      "h": 6,
+      "v": "month",
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 126,
+      "s": 13,
+      "v": "{date:yyyy}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 152,
+      "y": 126,
+      "s": 13,
+      "v": "{percent:year}",
+      "c": "ink",
+      "b": 1,
+      "a": 1
+     },
+     {
+      "t": "bar",
+      "x": 18,
+      "y": 137,
+      "w": 134,
+      "h": 6,
+      "v": "year",
+      "c": "accent"
+     }
+    ],
+    "accent": "#3B7DD8"
+   }
+  },
+  {
+   "id": "month-rose",
+   "name": {
+    "en": "Rose month",
+    "bn": "গোলাপি মাস"
+   },
+   "group": "date",
+   "kind": "MONTH",
+   "settings": {
+    "mark": "round",
+    "bg": "#F8E8E4",
+    "accent": "#D6336C"
+   }
+  },
+  {
+   "id": "month-ink",
+   "name": {
+    "en": "Ink month",
+    "bn": "কালো মাস"
+   },
+   "group": "date",
+   "kind": "MONTH",
+   "settings": {
+    "mark": "ring",
+    "bg": "#000000",
+    "accent": "#E8A317",
+    "others": "false",
+    "font": "cond"
+   }
+  },
+  {
+   "id": "sky-now",
+   "name": {
+    "en": "Sky now",
+    "bn": "এখনকার আকাশ"
+   },
+   "group": "sky",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "sky",
+      "x": 124,
+      "y": 44,
+      "s": 60
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 40,
+      "s": 38,
+      "v": "{temp}",
+      "c": "ink",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 112,
+      "s": 15,
+      "v": "{sky}",
+      "c": "ink",
+      "b": 1,
+      "a": -1,
+      "m": 136
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 134,
+      "s": 12.5,
+      "v": "↑{high}  ↓{low}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 152,
+      "s": 12,
+      "v": "{city}",
+      "c": "muted",
+      "b": 0,
+      "a": -1,
+      "m": 136
+     }
+    ],
+    "bg": "#2B3A55",
+    "bg2": "#14558F",
+    "accent": "#F2C14E"
+   }
+  },
+  {
+   "id": "sky-say",
+   "name": {
+    "en": "Weather in words",
+    "bn": "কথায় আবহাওয়া"
+   },
+   "group": "sky",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x150",
+    "layers": [
+     {
+      "t": "sky",
+      "x": 44,
+      "y": 46,
+      "s": 52
+     },
+     {
+      "t": "text",
+      "x": 82,
+      "y": 38,
+      "s": 14,
+      "v": "{city}",
+      "c": "muted",
+      "b": 1,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 82,
+      "y": 60,
+      "s": 18,
+      "v": "{temp}  {sky}",
+      "c": "ink",
+      "b": 1,
+      "a": -1,
+      "m": 250
+     },
+     {
+      "t": "para",
+      "x": 18,
+      "y": 88,
+      "w": 314,
+      "s": 15,
+      "v": "{say}",
+      "lines": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sun-times",
+   "name": {
+    "en": "Sunrise and sunset",
+    "bn": "সূর্যোদয় ও সূর্যাস্ত"
+   },
+   "group": "sky",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "dot",
+      "x": 85,
+      "y": 62,
+      "r": 22,
+      "c": "accent"
+     },
+     {
+      "t": "box",
+      "x": 0,
+      "y": 70,
+      "w": 170,
+      "h": 100,
+      "c": "#5B2E35"
+     },
+     {
+      "t": "line",
+      "x": 20,
+      "y": 70,
+      "x2": 150,
+      "y2": 70,
+      "p": 1.5,
+      "c": "#E9C7B0"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 100,
+      "s": 16,
+      "v": "↑ {rise}",
+      "c": "#FFFFFF",
+      "b": 1,
+      "a": 0
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 130,
+      "s": 16,
+      "v": "↓ {set}",
+      "c": "#FFFFFF",
+      "b": 1,
+      "a": 0
+     }
+    ],
+    "bg": "#C0601F",
+    "bg2": "#8A4A3A",
+    "accent": "#F2C14E"
+   }
+  },
+  {
+   "id": "weather-night",
+   "name": {
+    "en": "Midnight weather",
+    "bn": "রাতের আবহাওয়া"
+   },
+   "group": "sky",
+   "kind": "WEATHER",
+   "settings": {
+    "bg": "#0B1026",
+    "bg2": "#2B3A55",
+    "accent": "#F2C14E"
+   }
+  },
+  {
+   "id": "hello",
+   "name": {
+    "en": "Hello",
+    "bn": "শুভেচ্ছা"
+   },
+   "group": "life",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x130",
+    "layers": [
+     {
+      "t": "text",
+      "x": 18,
+      "y": 34,
+      "s": 24,
+      "v": "{hello}",
+      "c": "ink",
+      "b": 1,
+      "a": -1,
+      "m": 314
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 62,
+      "s": 14,
+      "v": "{date:EEEE, d MMMM}",
+      "c": "muted",
+      "b": 0,
+      "a": -1
+     },
+     {
+      "t": "line",
+      "x": 18,
+      "y": 84,
+      "x2": 332,
+      "y2": 84,
+      "p": 1,
+      "c": "line"
+     },
+     {
+      "t": "text",
+      "x": 18,
+      "y": 106,
+      "s": 14.5,
+      "v": "{next}",
+      "c": "ink",
+      "b": 1,
+      "a": -1,
+      "m": 220
+     },
+     {
+      "t": "text",
+      "x": 332,
+      "y": 106,
+      "s": 13,
+      "v": "{next_time}",
+      "c": "accentText",
+      "b": 1,
+      "a": 1,
+      "m": 90
+     }
+    ]
+   }
+  },
+  {
+   "id": "steps-ring",
+   "name": {
+    "en": "Step ring",
+    "bn": "স্টেপের বৃত্ত"
+   },
+   "group": "life",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "ring",
+      "x": 85,
+      "y": 85,
+      "r": 64,
+      "p": 13,
+      "v": "steps",
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 80,
+      "s": 27,
+      "v": "{steps}",
+      "c": "ink",
+      "b": 1,
+      "a": 0,
+      "m": 104
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 104,
+      "s": 12,
+      "v": "/ {goal}",
+      "c": "muted",
+      "b": 0,
+      "a": 0
+     }
+    ],
+    "bg": "#1D2625",
+    "accent": "#4C9A3F"
+   }
+  },
+  {
+   "id": "words",
+   "name": {
+    "en": "Your words",
+    "bn": "নিজের কথা"
+   },
+   "group": "life",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x150",
+    "layers": [
+     {
+      "t": "box",
+      "x": 0,
+      "y": 0,
+      "w": 8,
+      "h": 150,
+      "c": "accent"
+     },
+     {
+      "t": "para",
+      "x": 28,
+      "y": 34,
+      "w": 300,
+      "s": 23,
+      "v": "{line:Slow is smooth, smooth is fast}",
+      "b": 1,
+      "lines": 3
+     }
+    ],
+    "font": "serif",
+    "bg": "#F4EFE6",
+    "accent": "#8C3B2E",
+    "corner": "12"
+   }
+  },
+  {
+   "id": "overview-glass",
+   "name": {
+    "en": "Glass overview",
+    "bn": "স্বচ্ছ এক নজরে"
+   },
+   "group": "life",
+   "kind": "OVERVIEW",
+   "settings": {
+    "opacity": "45",
+    "theme": "dark",
+    "accent": "#E8A317"
+   }
+  },
+  {
+   "id": "news-dark",
+   "name": {
+    "en": "Evening paper",
+    "bn": "সন্ধ্যার পত্রিকা"
+   },
+   "group": "life",
+   "kind": "NEWS",
+   "settings": {
+    "bg": "#1D2625",
+    "accent": "#E9C7B0",
+    "corner": "16"
+   }
+  },
+  {
+   "id": "battery",
+   "name": {
+    "en": "Battery ring",
+    "bn": "ব্যাটারি"
+   },
+   "group": "tool",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "170x170",
+    "layers": [
+     {
+      "t": "ring",
+      "x": 85,
+      "y": 85,
+      "r": 62,
+      "p": 10,
+      "v": "battery",
+      "c": "accent"
+     },
+     {
+      "t": "text",
+      "x": 85,
+      "y": 85,
+      "s": 32,
+      "v": "{percent:battery}",
+      "c": "ink",
+      "b": 1,
+      "a": 0
+     }
+    ],
+    "accent": "#1F9E8F",
+    "corner": "48"
+   }
+  },
+  {
+   "id": "battery-bar",
+   "name": {
+    "en": "Battery bar",
+    "bn": "ব্যাটারি বার"
+   },
+   "group": "tool",
+   "kind": "CUSTOM",
+   "settings": {
+    "base": "350x96",
+    "layers": [
+     {
+      "t": "text",
+      "x": 18,
+      "y": 30,
+      "s": 14,
+      "v": "{date:EEE d}",
+      "c": "muted",
+      "b": 1,
+      "a": -1
+     },
+     {
+      "t": "text",
+      "x": 332,
+      "y": 30,
+      "s": 20,
+      "v": "{percent:battery}",
+      "c": "ink",
+      "b": 1,
+      "a": 1
+     },
+     {
+      "t": "bar",
+      "x": 18,
+      "y": 54,
+      "w": 314,
+      "h": 22,
+      "v": "battery",
+      "c": "accent"
+     }
+    ],
+    "accent": "#4C9A3F"
+   }
+  },
+  {
+   "id": "calc-night",
+   "name": {
+    "en": "Night calculator",
+    "bn": "রাতের ক্যালকুলেটর"
+   },
+   "group": "tool",
+   "kind": "CALC",
+   "settings": {
+    "bg": "#000000",
+    "accent": "#E4572E",
+    "keys": "32"
+   }
+  },
+  {
+   "id": "timer-tea",
+   "name": {
+    "en": "Tea timer",
+    "bn": "চায়ের টাইমার"
+   },
+   "group": "tool",
+   "kind": "TIMER",
+   "settings": {
+    "bg": "#5C6448",
+    "accent": "#E9C7B0",
+    "p1": "2",
+    "p2": "4",
+    "p3": "6"
+   }
+  },
+  {
+   "id": "music-wood",
+   "name": {
+    "en": "Walnut player",
+    "bn": "কাঠের প্লেয়ার"
+   },
+   "group": "tool",
+   "kind": "MUSIC",
+   "settings": {
+    "bg": "#7A5236",
+    "bg2": "#4A2F1E",
+    "accent": "#E8A317",
+    "corner": "16"
+   }
+  },
+  {
+   "id": "drawer-shelf",
+   "name": {
+    "en": "Wooden shelf",
+    "bn": "কাঠের তাক"
+   },
+   "group": "tool",
+   "kind": "DRAWER",
+   "settings": {
+    "scene": "shelf"
+   }
+  },
+  {
+   "id": "drawer-night",
+   "name": {
+    "en": "Night sky drawer",
+    "bn": "রাতের আকাশ ড্রয়ার"
+   },
+   "group": "tool",
+   "kind": "DRAWER",
+   "settings": {
+    "scene": "night",
+    "icons": "line"
+   }
+  }
+ ]
+}
